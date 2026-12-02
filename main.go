@@ -4,5 +4,7 @@ package main
 // the <icon src="AllIcons.Actions.Execute"/> icon in the gutter and select the <b>Run</b> menu item from here.</p>
 func main() {
 	//day1_p1()
-	day1_p2()
+	//day1_p2()
+	//day2_p1()
+	day2_p2()
 }
