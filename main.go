@@ -6,5 +6,7 @@ func main() {
 	//day1_p1()
 	//day1_p2()
 	//day2_p1()
-	day2_p2()
+	//day2_p2()
+	//day3_p1()
+	day3_p2()
 }
