@@ -175,7 +175,7 @@ func day4_p1() {
 }
 
 func day4_p2() {
-	scanner := loadDayFile(4, true)
+	scanner := loadDayFile(4, false)
 	largeText := ""
 	for scanner.Scan() {
 		largeText += strings.TrimSpace(scanner.Text())

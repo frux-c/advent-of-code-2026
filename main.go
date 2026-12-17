@@ -8,5 +8,9 @@ func main() {
 	//day2_p1()
 	//day2_p2()
 	//day3_p1()
-	day3_p2()
+	//day3_p2()
+	//day4_p1()
+	//day4_p2()
+	//day5_p1()
+	day5_p2()
 }
